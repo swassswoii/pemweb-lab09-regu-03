@@ -17,6 +17,8 @@ app.get('/', (req, res) => {
 
 // === AREA PENDAFTARAN RUTE MODUL TIM ===
 // Rute modul buku dan anggota akan ditambahkan di bawah ini.
+const bukuRoutes = require('./routes/bukuRoutes');
+app.use('/api/buku', bukuRoutes);
 
 app.listen(PORT, () => {
   console.log(`Server berjalan pada http://localhost:${PORT}`);
