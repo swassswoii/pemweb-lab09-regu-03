@@ -8,7 +8,11 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 
 app.get('/', (req, res) => {
-  throw new Error('Simulasi Bug Produksi');
+  res.json({
+    aplikasi: process.env.APP_NAME || 'Portal Katalog TI',
+    status: 'Server Aktif',
+    versi: '1.0.0'
+  });
 });
 
 // === AREA PENDAFTARAN RUTE MODUL TIM ===
